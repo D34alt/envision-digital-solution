@@ -8,7 +8,7 @@
 ## Linear — task & status home
 
 No Linear project mapped yet. When ongoing work starts here, create one under
-team `Monolith` (`MNO`) per the global Linear rule and record it in this line.
+team `Envision` (`ENV`) per the global Linear rule and record it in this line.
 
 ## Tech
 
